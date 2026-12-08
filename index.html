@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OSIRIS | Rocket Tec Sinaloa 2026</title>
+  <meta name="description" content="Portafolio digital del equipo OSIRIS para Rocket Tec Sinaloa 2026." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="site-bg" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio de OSIRIS">
+      <img src="assets/logo.png" alt="Logo oficial de OSIRIS" />
+      <div>
+        <strong>OSIRIS</strong>
+        <span>Rocket Tec Sinaloa 2026</span>
+      </div>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span><span></span>
+      <span class="sr-only">Abrir navegación</span>
+    </button>
+
+    <nav class="primary-nav" id="primaryNav">
+      <a href="#inicio">Inicio</a>
+      <a href="#identidad">Identidad</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#mision">Misión</a>
+      <a href="#ruta">Ruta</a>
+      <a href="#diseno">Diseño</a>
+      <a href="#experimentos">Simulación</a>
+      <a href="#fisica">Física</a>
+      <a href="#lanzamiento">Lanzamiento</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#conclusiones">Conclusiones</a>
+      <a href="#documentacion">Documentación</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="audio-toggle" id="sound" aria-pressed="false">Audio: off</button>
+      <a class="mini-button" href="assets/reporte-publico.pdf" target="_blank" rel="noopener">IMRaD</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="inicio">
+      <div class="hero-grid"></div>
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow">F1025B · Grupo 503 · Equipo 02 · Tecnológico de Monterrey, Campus Sinaloa</p>
+        <div class="mission-chip">Ventana GAMMA · misión finalizada</div>
+        <h1>OSIRIS <span>2026</span></h1>
+        <p class="hero-tagline">Algo está por despegar.</p>
+        <p class="hero-text">Portafolio digital del proyecto Rocket Tec Sinaloa 2026. Un registro integral del diseño, la simulación, la manufactura, la experimentación y el vuelo del cohete OSIRIS.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#resultados">Ver resultados</a>
+          <a class="button button-secondary" href="#documentacion">Explorar documentación</a>
+        </div>
+      </div>
+
+      <div class="hero-panel" data-reveal>
+        <div class="hud-card hero-brand-card">
+          <img class="hero-logo" src="assets/logo.png" alt="Logo OSIRIS" />
+          <div>
+            <p class="panel-label">Identidad de misión</p>
+            <h2>OSIRIS</h2>
+            <p>Equipo y cohete del proyecto Rocket Tec Sinaloa 2026.</p>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="hud-card"><span class="panel-label">Estado</span><strong>Misión finalizada</strong><small>04 dic 2026 · 08:24 a. m.</small></article>
+          <article class="hud-card"><span class="panel-label">Apogeo experimental</span><strong>62 m</strong><small>Trayectoria principalmente vertical</small></article>
+          <article class="hud-card"><span class="panel-label">Duración</span><strong>35 s</strong><small>Vuelo total registrado</small></article>
+          <article class="hud-card"><span class="panel-label">Predicción MATLAB</span><strong>62.71 m</strong><small>Error de apogeo: 1.15 %</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell" id="identidad">
+      <div class="section-head" data-reveal>
+        <span class="section-index">01</span>
+        <div>
+          <p class="eyebrow">Identidad visual y presentación</p>
+          <h2>Un sistema visual para una misión aeroespacial</h2>
+          <p>La identidad de OSIRIS integra exploración espacial, tecnología y documentación técnica dentro de una experiencia visual coherente, legible y profesional.</p>
+        </div>
+      </div>
+
+      <div class="identity-layout">
+        <article class="hud-card intro-card" data-reveal>
+          <h3>Ficha de proyecto</h3>
+          <ul class="info-list">
+            <li><span>Cohete y equipo</span><strong>OSIRIS</strong></li>
+            <li><span>Proyecto</span><strong>Rocket Tec Sinaloa 2026</strong></li>
+            <li><span>Unidad formativa</span><strong>F1025B</strong></li>
+            <li><span>Grupo</span><strong>503</strong></li>
+            <li><span>Equipo</span><strong>02</strong></li>
+            <li><span>Institución</span><strong>Tecnológico de Monterrey, Campus Sinaloa</strong></li>
+            <li><span>Profesor</span><strong>Edgar Alonso Chucuán Martínez</strong></li>
+          </ul>
+        </article>
+
+        <article class="hud-card" data-reveal>
+          <h3>Slogan y lenguaje visual</h3>
+          <p class="big-quote">“Algo está por despegar.”</p>
+          <p>El sistema visual utiliza fondos oscuros, acentos maroon, crema estelar y elementos de telemetría para comunicar innovación, precisión y exploración.</p>
+          <div class="palette">
+            <span style="--chip:#120913">#120913</span>
+            <span style="--chip:#3b1224">#3B1224</span>
+            <span style="--chip:#8e354a">#8E354A</span>
+            <span style="--chip:#d7b58a">#D7B58A</span>
+            <span style="--chip:#fff1d7">#FFF1D7</span>
+          </div>
+          <div class="type-list">
+            <div><strong>Orbitron</strong><span>Títulos y telemetría</span></div>
+            <div><strong>Inter</strong><span>Texto y navegación</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell" id="equipo">
+      <div class="section-head" data-reveal>
+        <span class="section-index">02</span>
+        <div>
+          <p class="eyebrow">Conoce al equipo</p>
+          <h2>Cinco integrantes. Una misión.</h2>
+          <p>Todos los integrantes son estudiantes de primer semestre del Tecnológico de Monterrey, Campus Sinaloa, y autorizaron el uso de sus fotografías para este portafolio.</p>
+        </div>
+      </div>
+
+      <div class="split-layout">
+        <figure class="feature-figure" data-reveal>
+          <img src="assets/antes.jpg" alt="Fotografía grupal del equipo OSIRIS" loading="lazy" />
+          <figcaption>Fotografía grupal del equipo OSIRIS previa al lanzamiento oficial.</figcaption>
+        </figure>
+        <article class="hud-card" data-reveal>
+          <h3>Trabajo colaborativo</h3>
+          <p>El proyecto OSIRIS combinó investigación, diseño del sistema de recuperación, modelación teórica, construcción del prototipo y apoyo en pruebas y simulaciones. La coordinación entre áreas permitió iterar el diseño del paracaídas, construir el cohete, comparar predicciones y documentar el lanzamiento final.</p>
+        </article>
+      </div>
+
+      <div class="team-grid">
+        <article class="member-card" data-reveal>
+          <img src="assets/keira.jpg" alt="Keira Monserrat Torres Alarcon" loading="lazy" />
+          <div><h3>Keira Monserrat Torres Alarcon</h3><p>Ingeniería en Inteligencia Artificial y Ciencia de Datos</p><strong>Investigación y análisis</strong><p>Investigación, análisis de información y desarrollo de propuestas.</p></div>
+        </article>
+        <article class="member-card" data-reveal>
+          <img src="assets/giovanna.jpg" alt="Giovanna Valentina Beltrán Camacho" loading="lazy" />
+          <div><h3>Giovanna Valentina Beltrán Camacho</h3><p>Ingeniería en Inteligencia Artificial y Ciencia de Datos</p><strong>Diseño del sistema de recuperación</strong><p>Investigación, creación y mejora de los prototipos del paracaídas.</p></div>
+        </article>
+        <article class="member-card" data-reveal>
+          <img src="assets/uziel.jpg" alt="Uziel Alfredo Rubio Montes" loading="lazy" />
+          <div><h3>Uziel Alfredo Rubio Montes</h3><p>Ingeniería en Inteligencia Artificial y Ciencia de Datos</p><strong>Pruebas y colaboración en diseño</strong><p>Participó en actividades prácticas y experimentales, apoyó en pruebas del prototipo y colaboró en el diseño y simulaciones mediante SolidWorks.</p></div>
+        </article>
+        <article class="member-card" data-reveal>
+          <img src="assets/isauro.jpg" alt="Isauro Beltran Hernandez" loading="lazy" />
+          <div><h3>Isauro Beltran Hernandez</h3><p>Ingeniería Civil</p><strong>Construcción del cohete</strong><p>Creación del prototipo del cohete.</p></div>
+        </article>
+        <article class="member-card" data-reveal>
+          <img src="assets/mario.jpg" alt="Mario Arturo Arambula Castro" loading="lazy" />
+          <div><h3>Mario Arturo Arambula Castro</h3><p>Ingeniería en Tecnologías Computacionales</p><strong>Modelación teórica y predicción</strong><p>Formulación de los fundamentos teóricos para la predicción del vuelo.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell" id="mision">
+      <div class="section-head" data-reveal>
+        <span class="section-index">03</span>
+        <div>
+          <p class="eyebrow">Nuestra misión</p>
+          <h2>Predecir antes de experimentar</h2>
+          <p>OSIRIS se desarrolló para evaluar la precisión de modelos fisicomatemáticos y computacionales del vuelo de un cohete experimental, comparándolos con el resultado real del lanzamiento.</p>
+        </div>
+      </div>
+      <div class="cards-grid three-up">
+        <article class="hud-card" data-reveal><h3>Reto</h3><p>Diseñar, construir y lanzar un cohete experimental dentro del marco Rocket Tec Sinaloa 2026.</p></article>
+        <article class="hud-card" data-reveal><h3>Objetivo</h3><p>Comparar las predicciones del vuelo con los resultados experimentales, buscando un error de apogeo menor o igual al 10 %.</p></article>
+        <article class="hud-card" data-reveal><h3>Metodología</h3><p>Física → Matemáticas → Computación. Observar, modelar, simular y contrastar con la realidad.</p></article>
+      </div>
+      <article class="hud-card full-width" data-reveal>
+        <h3>Socios formadores</h3>
+        <p>El proyecto reconoce a <strong>Optimen</strong> y al <strong>Clúster Aeroespacial del Bajío</strong> como socios formadores del reto.</p>
+      </article>
+    </section>
+
+    <section class="section-shell" id="ruta">
+      <div class="section-head" data-reveal>
+        <span class="section-index">04</span>
+        <div>
+          <p class="eyebrow">Nuestra ruta de ingeniería</p>
+          <h2>Línea del tiempo del proyecto</h2>
+          <p>Una secuencia visual de las etapas principales del proyecto, desde la formación del equipo hasta los lanzamientos experimentales y oficiales.</p>
+        </div>
+      </div>
+      <div class="timeline-track" data-reveal>
+        <article class="timeline-card"><span>01</span><h3>Formación del equipo</h3><p>Organización del equipo OSIRIS y definición inicial del proyecto.</p></article>
+        <article class="timeline-card"><span>02</span><h3>Diseño empírico del paracaídas</h3><p>Desarrollo de seis prototipos del sistema de recuperación.</p></article>
+        <article class="timeline-card"><span>03</span><h3>Modelación física</h3><p>Desarrollo del análisis de fuerzas y las fases del vuelo.</p></article>
+        <article class="timeline-card"><span>04</span><h3>Simulaciones</h3><p>Predicciones mediante MATLAB, RPL y análisis posterior en SolidWorks.</p></article>
+        <article class="timeline-card"><span>05</span><h3>Prueba estática del motor</h3><p>Adquisición experimental de fuerza contra tiempo con SPARKvue.</p></article>
+        <article class="timeline-card"><span>06</span><h3>Diseño y manufactura</h3><p>Construcción del cohete, ensamble y verificación de masa.</p></article>
+        <article class="timeline-card"><span>07</span><h3>Predicciones de vuelo</h3><p>Comparación de apogeo y tiempo de vuelo antes del lanzamiento.</p></article>
+        <article class="timeline-card"><span>08</span><h3>Campaña de lanzamientos</h3><p>Ventanas ALFA, BETA y GAMMA, culminando en la misión final.</p></article>
+      </div>
+    </section>
+
+    <section class="section-shell" id="diseno">
+      <div class="section-head" data-reveal>
+        <span class="section-index">05</span>
+        <div>
+          <p class="eyebrow">Diseño y manufactura</p>
+          <h2>De la simulación a la realidad</h2>
+          <p>El diseño del cohete fue evaluado en Rocket Physics Lab y complementado con el modelado del sistema de recuperación en SolidWorks.</p>
+        </div>
+      </div>
+
+      <div class="metric-grid">
+        <article class="metric-card" data-reveal><span>Masa simulada</span><strong>45.4 g</strong></article>
+        <article class="metric-card" data-reveal><span>Masa real final</span><strong>49.6 g</strong></article>
+        <article class="metric-card" data-reveal><span>Sistema de recuperación</span><strong>21.8 g</strong></article>
+        <article class="metric-card" data-reveal><span>Centro de masa</span><strong>21.7 cm</strong></article>
+        <article class="metric-card" data-reveal><span>Centro de presión</span><strong>25.9 cm</strong></article>
+        <article class="metric-card" data-reveal><span>Estabilidad</span><strong>1.52 calibres</strong></article>
+      </div>
+
+      <div class="split-layout">
+        <article class="hud-card" data-reveal>
+          <h3>Componentes principales</h3>
+          <ul class="bullet-list">
+            <li>Ojiva de PLA Aero: 9.8 cm.</li>
+            <li>Cuerpo de opalina: 21.59 cm.</li>
+            <li>Diámetro: 2.8 cm.</li>
+            <li>Cuatro alerones de PLA Aero.</li>
+            <li>Portamotor de PLA Aero.</li>
+            <li>Motor Estes A10-3T.</li>
+            <li>Paracaídas hexagonal de 40 cm con cuerdas de 40 cm.</li>
+            <li>Altímetro Estes.</li>
+          </ul>
+        </article>
+
+        <article class="hud-card" data-reveal>
+          <h3>Materiales y manufactura</h3>
+          <p>El prototipo integra PLA Aero para piezas impresas, opalina para el cuerpo y componentes comerciales para propulsión y medición. La fotografía del pesaje se conserva como evidencia del proceso de manufactura, mientras que el valor final reportado antes del lanzamiento fue de <strong>49.6 g</strong>.</p>
+        </article>
+      </div>
+
+      <div class="media-grid three-col">
+        <figure class="media-card" data-reveal><img src="assets/rpl.jpg" alt="Diseño del cohete OSIRIS en Rocket Physics Lab" loading="lazy"><figcaption>Diseño del cohete en Rocket Physics Lab.</figcaption></figure>
+        <figure class="media-card" data-reveal><img src="assets/pesaje.jpg" alt="Registro fotográfico del pesaje del prototipo" loading="lazy"><figcaption>Registro fotográfico del proceso de pesaje.</figcaption></figure>
+        <figure class="media-card" data-reveal><img src="assets/cohete.jpg" alt="Prototipo OSIRIS terminado" loading="lazy"><figcaption>Prototipo OSIRIS terminado.</figcaption></figure>
+      </div>
+
+      <div class="media-grid two-col">
+        <figure class="media-card" data-reveal><img src="assets/solidworks-modelo.png" alt="Modelo en SolidWorks de la ojiva y el paracaídas" loading="lazy"><figcaption>Modelo del sistema de recuperación en SolidWorks.</figcaption></figure>
+        <article class="hud-card" data-reveal>
+          <h3>Estado de evidencias</h3>
+          <p>La evidencia de modelo CAD y Flow Simulation se integró al portafolio. Las evidencias independientes de impresión 3D siguen pendientes de documentación visual específica y no se sustituyeron por contenido artificial.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell" id="experimentos">
+      <div class="section-head" data-reveal>
+        <span class="section-index">06</span>
+        <div>
+          <p class="eyebrow">Experimentación y simulación</p>
+          <h2>Experimentar, modelar y validar</h2>
+          <p>Esta etapa integró pruebas del sistema de recuperación, prueba estática del motor, modelación en MATLAB, simulaciones en RPL y análisis aerodinámico en SolidWorks.</p>
+        </div>
+      </div>
+
+      <div class="split-layout split-top">
+        <article class="hud-card" data-reveal>
+          <h3>Prototipos de paracaídas</h3>
+          <p>Se desarrollaron seis prototipos, modificando geometría, dimensiones y longitud de cuerdas. Los primeros tres se probaron desde 11.7 m. En las últimas tres pruebas se añadieron 12 g de plastilina para simular la masa del altímetro. Se seleccionó el sexto por presentar un descenso más lento y estable.</p>
+          <figure class="inner-figure"><img src="assets/experimento.jpg" alt="Evidencia de elaboración de prototipos de paracaídas" loading="lazy"><figcaption>Elaboración y ajuste del sistema de recuperación.</figcaption></figure>
+        </article>
+        <article class="hud-card" data-reveal>
+          <h3>Prueba estática del motor</h3>
+          <p>Durante la prueba estática se utilizó SPARKvue y un sensor de fuerza de alta resolución con muestreo a 100 Hz. Los datos fueron exportados y graficados en MATLAB.</p>
+          <div class="video-stack">
+            <video controls playsinline preload="metadata" src="assets/estatica.mp4"></video>
+            <p class="video-note">Video de la prueba estática en cámara lenta.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="media-grid two-col">
+        <figure class="media-card" data-reveal><img src="assets/grafica5.jpg" alt="Curva experimental de fuerza en función del tiempo" loading="lazy"><figcaption>Curva experimental de fuerza contra tiempo — prueba estática del motor.</figcaption></figure>
+        <article class="hud-card" data-reveal>
+          <h3>Utilidad de cada herramienta</h3>
+          <ul class="bullet-list compact">
+            <li><strong>MATLAB:</strong> modelación matemática de las cuatro fases del vuelo.</li>
+            <li><strong>RPL:</strong> simulación del cohete y evaluación de estabilidad.</li>
+            <li><strong>SolidWorks Flow Simulation:</strong> análisis aerodinámico de la ojiva y el sistema de recuperación.</li>
+          </ul>
+          <p>Los valores de empuje máximo, tiempo de combustión e impulso total siguen pendientes de verificación cuantitativa.</p>
+        </article>
+      </div>
+
+      <h3 class="subsection-title" data-reveal>SolidWorks Flow Simulation</h3>
+      <div class="cards-grid three-up">
+        <article class="hud-card" data-reveal><span class="panel-label">Coeficiente de arrastre final</span><strong>0.930701</strong><small>Análisis posterior al lanzamiento</small></article>
+        <article class="hud-card" data-reveal><span class="panel-label">Fuerza vertical simulada</span><strong>0.794981 N</strong><small>Resultado final del estudio</small></article>
+        <article class="hud-card" data-reveal><span class="panel-label">Convergencia del estudio</span><strong>87 iteraciones</strong><small>43,053 celdas de fluido</small></article>
+      </div>
+      <div class="media-grid three-col">
+        <figure class="media-card" data-reveal><img src="assets/solidworks-modelo.png" alt="Modelo SolidWorks de OSIRIS" loading="lazy"><figcaption>Modelo 3D del sistema de recuperación.</figcaption></figure>
+        <figure class="media-card" data-reveal><img src="assets/solidworks-flujo.png" alt="Visualización de flujo en SolidWorks" loading="lazy"><figcaption>Visualización del flujo de aire alrededor del sistema.</figcaption></figure>
+        <figure class="media-card" data-reveal><img src="assets/solidworks-solver.png" alt="Pantalla del solver de SolidWorks Flow Simulation" loading="lazy"><figcaption>Convergencia del solver y resultados del estudio.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section-shell" id="fisica">
+      <div class="section-head" data-reveal>
+        <span class="section-index">07</span>
+        <div>
+          <p class="eyebrow">La física del vuelo</p>
+          <h2>Cuatro fases. Un modelo de misión.</h2>
+          <p>La explicación física del vuelo se organizó en cuatro fases con sus fuerzas principales, diagramas de cuerpo libre y gráficas generadas por el equipo.</p>
+        </div>
+      </div>
+
+      <div class="phase-grid">
+        <article class="phase-card" data-reveal><img src="assets/fase1.jpg" alt="Diagrama de la fase I"><div><span>Fase I</span><h3>Despegue → MaxQ</h3><p>Predominan empuje, peso y arrastre. El cohete acelera verticalmente hasta alcanzar la zona de máxima carga aerodinámica.</p></div></article>
+        <article class="phase-card" data-reveal><img src="assets/fase2.jpg" alt="Diagrama de la fase II"><div><span>Fase II</span><h3>MaxQ → Apogeo</h3><p>Tras el fin del empuje, el cohete continúa ascendiendo por inercia mientras el peso y el arrastre se oponen al movimiento.</p></div></article>
+        <article class="phase-card" data-reveal><img src="assets/fase3.jpg" alt="Diagrama de la fase III"><div><span>Fase III</span><h3>Apogeo → Separación</h3><p>En el modelo de RPL esta fase no se presentó, pero en el lanzamiento real ocurrió brevemente con la transición al descenso.</p></div></article>
+        <article class="phase-card" data-reveal><img src="assets/fase4.jpg" alt="Diagrama de la fase IV"><div><span>Fase IV</span><h3>Recuperación</h3><p>El sistema desciende bajo la acción del peso y la resistencia del aire. La apertura del paracaídas permite una recuperación más lenta y estable.</p></div></article>
+      </div>
+
+      <div class="media-grid four-col">
+        <figure class="media-card" data-reveal><img src="assets/grafica1.jpg" alt="Gráfica de fuerza neta en función del tiempo" loading="lazy"><figcaption>Fuerza neta en función del tiempo.</figcaption></figure>
+        <figure class="media-card" data-reveal><img src="assets/grafica2.jpg" alt="Gráfica de aceleración en función del tiempo" loading="lazy"><figcaption>Aceleración en función del tiempo.</figcaption></figure>
+        <figure class="media-card" data-reveal><img src="assets/grafica3.jpg" alt="Gráfica de velocidad en función del tiempo" loading="lazy"><figcaption>Velocidad en función del tiempo.</figcaption></figure>
+        <figure class="media-card" data-reveal><img src="assets/grafica4.jpg" alt="Gráfica de posición vertical en función del tiempo" loading="lazy"><figcaption>Posición vertical en función del tiempo.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section-shell" id="lanzamiento">
+      <div class="section-head" data-reveal>
+        <span class="section-index">08</span>
+        <div>
+          <p class="eyebrow">Campaña de lanzamiento</p>
+          <h2>Cuatro ventanas. Una evolución.</h2>
+          <p>OSIRIS participó en tres ventanas experimentales previas y una ventana oficial GAMMA, donde se registró el lanzamiento final documentado en esta página.</p>
+        </div>
+      </div>
+
+      <div class="timeline-track mission-track" data-reveal>
+        <article class="timeline-card mission-card"><span>ALFA-4</span><h3>13 nov 2026 · 07:57 h</h3><p>Primer lanzamiento experimental. Se observaron problemas de estabilidad y el paracaídas no se desplegó correctamente.</p><small>Masa registrada: 61.4 g · Recuperación parcial</small></article>
+        <article class="timeline-card mission-card"><span>BETA-1</span><h3>25 nov 2026 · 09:45 h</h3><p>Se recuperó la ojiva en buenas condiciones y el sistema de recuperación mostró mejoras respecto a la etapa anterior.</p><small>Masa registrada: 48 g · Recuperación completa</small></article>
+        <article class="timeline-card mission-card"><span>BETA-4</span><h3>02 dic 2026 · 11:57 h</h3><p>El paracaídas se desplegó completamente, con desplazamiento provocado por el viento fuera del área inicial.</p><small>Masa registrada: 39.4 g · Recuperación completa</small></article>
+        <article class="timeline-card mission-card active"><span>GAMMA</span><h3>04 dic 2026 · 08:24 h</h3><p>Lanzamiento oficial con trayectoria principalmente vertical, apertura correcta del paracaídas y recuperación completa del prototipo.</p><small>Apogeo: 62 m · Vuelo total: 35 s</small></article>
+      </div>
+
+      <div class="metric-grid compact-grid">
+        <article class="metric-card" data-reveal><span>Temperatura</span><strong>32.4 °C</strong></article>
+        <article class="metric-card" data-reveal><span>Humedad</span><strong>45 %</strong></article>
+        <article class="metric-card" data-reveal><span>Resultado</span><strong>Recuperación exitosa</strong></article>
+        <article class="metric-card" data-reveal><span>Estado del prototipo</span><strong>Buen estado</strong></article>
+      </div>
+
+      <div class="media-grid two-col">
+        <figure class="media-card" data-reveal><img src="assets/antes.jpg" alt="Fotografía oficial antes del lanzamiento" loading="lazy"><figcaption>Fotografía oficial antes del lanzamiento.</figcaption></figure>
+        <figure class="media-card" data-reveal><img src="assets/despues.jpg" alt="Fotografía después de la recuperación" loading="lazy"><figcaption>Fotografía posterior a la recuperación del sistema.</figcaption></figure>
+        <figure class="media-card" data-reveal><video controls playsinline preload="metadata" src="assets/despegue.mp4"></video><figcaption>Video del despegue en cámara lenta.</figcaption></figure>
+        <figure class="media-card" data-reveal><video controls playsinline preload="metadata" src="assets/vuelo.mp4"></video><figcaption>Video del vuelo completo.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section-shell" id="resultados">
+      <div class="section-head" data-reveal>
+        <span class="section-index">09</span>
+        <div>
+          <p class="eyebrow">Resultados y capacidad predictiva</p>
+          <h2>Comparar teoría, simulación y realidad</h2>
+          <p>Se distinguen claramente los valores provenientes de MATLAB, Rocket Physics Lab y la medición experimental del lanzamiento final.</p>
+        </div>
+      </div>
+
+      <div class="cards-grid four-up">
+        <article class="hud-card" data-reveal><span class="panel-label">Apogeo experimental</span><strong>62 m</strong><small>Resultado del lanzamiento final</small></article>
+        <article class="hud-card" data-reveal><span class="panel-label">Duración experimental</span><strong>35 s</strong><small>Vuelo completo registrado</small></article>
+        <article class="hud-card" data-reveal><span class="panel-label">Error MATLAB</span><strong>1.15 %</strong><small>Respecto al apogeo experimental</small></article>
+        <article class="hud-card" data-reveal><span class="panel-label">Error RPL</span><strong>5.65 %</strong><small>Predicción sin apertura anticipada</small></article>
+      </div>
+
+      <div class="data-layout">
+        <div class="table-card hud-card" data-reveal>
+          <h3>Comparativa numérica</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Variable</th><th>MATLAB</th><th>RPL</th><th>Experimental</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Apogeo (m)</td><td>62.71</td><td>65.5</td><td>62</td></tr>
+                <tr><td>Error porcentual del apogeo</td><td>1.15 %</td><td>5.65 %</td><td>—</td></tr>
+                <tr><td>Duración del vuelo (s)</td><td>25.46</td><td>24.89</td><td>35</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="chart-card hud-card" data-reveal>
+          <h3>Apogeo comparado</h3>
+          <div class="bar-chart">
+            <div class="bar-row"><span>MATLAB</span><div class="bar-track"><i style="width:95.7%"></i></div><b>62.71</b></div>
+            <div class="bar-row"><span>RPL</span><div class="bar-track"><i style="width:100%"></i></div><b>65.5</b></div>
+            <div class="bar-row highlight"><span>Experimental</span><div class="bar-track"><i style="width:94.7%"></i></div><b>62</b></div>
+          </div>
+          <h3>Duración comparada</h3>
+          <div class="bar-chart">
+            <div class="bar-row"><span>MATLAB</span><div class="bar-track"><i style="width:72.7%"></i></div><b>25.46</b></div>
+            <div class="bar-row"><span>RPL</span><div class="bar-track"><i style="width:71.1%"></i></div><b>24.89</b></div>
+            <div class="bar-row highlight"><span>Experimental</span><div class="bar-track"><i style="width:100%"></i></div><b>35</b></div>
+          </div>
+        </div>
+      </div>
+      <article class="hud-card full-width" data-reveal>
+        <p>El valor de <strong>65.5 m</strong> obtenido en RPL corresponde a una predicción sin considerar la apertura anticipada del paracaídas. Las discrepancias observadas se asocian a simplificaciones del modelo, a la sensibilidad del sistema de recuperación y al efecto del viento durante la misión final.</p>
+      </article>
+    </section>
+
+    <section class="section-shell" id="conclusiones">
+      <div class="section-head" data-reveal>
+        <span class="section-index">10</span>
+        <div>
+          <p class="eyebrow">Aprendizajes y conclusiones</p>
+          <h2>De la ingeniería empírica a la ingeniería predictiva</h2>
+          <p>El proyecto permitió conectar observación, teoría, simulación y experimentación para comprender el comportamiento real del vuelo.</p>
+        </div>
+      </div>
+      <div class="cards-grid two-up">
+        <article class="hud-card" data-reveal><h3>Aprendizajes</h3><p>Se fortalecieron habilidades en Física, Matemáticas y Computación, así como la interpretación crítica de resultados y la documentación del proceso de ingeniería.</p></article>
+        <article class="hud-card" data-reveal><h3>Dificultades</h3><p>Se enfrentaron ajustes iterativos del paracaídas, limitaciones en la instrumentación, variaciones ambientales y diferencias entre la idealización del modelo y el vuelo real.</p></article>
+        <article class="hud-card" data-reveal><h3>Posibles mejoras</h3><p>Incorporar mejores validaciones del empuje, mayor instrumentación, arrastre durante el ascenso, refinamiento de parámetros aerodinámicos y documentación visual más amplia de la manufactura.</p></article>
+        <article class="hud-card" data-reveal><h3>Reflexión final</h3><p>OSIRIS demostró que una misión pequeña puede convertirse en una experiencia integral de diseño, análisis y colaboración. La evidencia experimental confirmó que predecir antes de experimentar es una herramienta valiosa para la toma de decisiones.</p></article>
+      </div>
+    </section>
+
+    <section class="section-shell" id="documentacion">
+      <div class="section-head" data-reveal>
+        <span class="section-index">11</span>
+        <div>
+          <p class="eyebrow">Documentación del proyecto</p>
+          <h2>La ciencia detrás de OSIRIS</h2>
+          <p>El sitio reúne un resumen visual del reporte IMRaD, enlaces técnicos, evidencias audiovisuales y créditos del proyecto.</p>
+        </div>
+      </div>
+
+      <div class="cards-grid four-up">
+        <article class="hud-card" data-reveal><h3>Introducción</h3><p>Problema, objetivo e hipótesis de predicción del apogeo.</p></article>
+        <article class="hud-card" data-reveal><h3>Métodos</h3><p>Diseño, modelación, simulación, prueba estática y lanzamiento.</p></article>
+        <article class="hud-card" data-reveal><h3>Resultados</h3><p>Comparación entre MATLAB, RPL y el lanzamiento experimental.</p></article>
+        <article class="hud-card" data-reveal><h3>Discusión</h3><p>Limitaciones de modelos, efecto del viento y mejoras futuras.</p></article>
+      </div>
+
+      <div class="doc-actions" data-reveal>
+        <a class="button button-primary" href="assets/reporte-publico.pdf" target="_blank" rel="noopener">Consultar reporte IMRaD</a>
+        <a class="button button-secondary" href="assets/reporte-publico.pdf" download>Descargar PDF</a>
+        <a class="button button-secondary" href="assets/solidworks-estudio.pdf" download>Descargar estudio de SolidWorks</a>
+      </div>
+
+      <div class="split-layout">
+        <article class="hud-card" data-reveal>
+          <h3>Enlaces del proyecto</h3>
+          <ul class="bullet-list compact">
+            <li><a href="https://echucuan.github.io/rpl/?v=2#estes/cohete" target="_blank" rel="noopener">Rocket Physics Lab Sinaloa</a></li>
+            <li><a href="https://echucuan.github.io/rocketTecSinaloa2026/" target="_blank" rel="noopener">Sitio oficial de Rocket Tec Sinaloa 2026</a></li>
+          </ul>
+          <p>La galería, las gráficas, los videos y las referencias bibliográficas del proyecto se complementan con el reporte IMRaD y con la documentación técnica del estudio en SolidWorks.</p>
+        </article>
+        <article class="hud-card" data-reveal>
+          <h3>Agradecimientos</h3>
+          <ul class="bullet-list compact">
+            <li>Edgar Alonso Chucuán Martínez — orientación y asesoramiento.</li>
+            <li>Kassandra Meza Ibarra — apoyo en prácticas de laboratorio, papel retardante y resolución de dudas.</li>
+            <li>Juan Daniel Velducea Ruiz — apoyo de laboratorio, herramientas y resolución de dudas.</li>
+            <li>Kate Suri Villegas Sapiens — apoyo en la creación del paracaídas.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>OSIRIS · Rocket Tec Sinaloa 2026</strong>
+      <p>Portafolio digital estático optimizado para GitHub Pages, compatible con computadora y celular.</p>
+    </div>
+    <a href="#top" class="mini-button">Volver arriba</a>
+  </footer>
+</body>
+</html>
