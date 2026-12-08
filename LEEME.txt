@@ -1,0 +1,1 @@
+Subir el contenido a la raíz del repositorio existente. No borrar assets/logo.png ni assets/hero-aprobado.png originales. El video de prueba estática ahora es MP4. El estudio SolidWorks contiene las páginas técnicas 1–5; se excluye el anexo de consultas. No se incluye el archivo CAD nativo por no haber podido revisar sus metadatos.
